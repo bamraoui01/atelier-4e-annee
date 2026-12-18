@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon atelier de 4e année</title>
+<meta name="claude:search" content="Site d'entraînement pour un élève de 4e année du programme français : exercices de mathématiques (multiplication, division, valeur de position, arrondis, fractions, calcul) et de français (conjugaison au présent, homophones, pluriel des noms, dictée de mots). Chaque partie propose 10 questions à choix avec une explication après chaque réponse et des étoiles à gagner. Style cahier d'école coloré, gros boutons faciles à toucher.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf6,#101a33);--ink:light-dark(#1b2240,#f3f1ea);--soft:light-dark(#5a6386,#b9bfd8);--blue:light-dark(#2b59c3,#3d6fe0);--sun:#ffd23f;--coral:#ff6b4a;--ok:light-dark(#1f8a5b,#4fd39a);--card:light-dark(#ffffff,#18244a);--line:light-dark(#e4e1d4,#2a3866)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding:26px 0 30px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,52px)}
+.hero p{font-size:18px;margin:10px 0 0;max-width:34ch;color:#e6ecff}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:360px;margin:auto}}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Mon atelier de 4e année</h1>
+   <p>Choisis une activité, réponds à 10 questions et gagne jusqu'à 3 étoiles.</p>
+  </div>
+  <svg viewBox="0 0 420 260" role="img" aria-label="Un cahier ouvert avec des calculs et des mots, un crayon et des étoiles">
+   <rect x="20" y="30" width="380" height="210" rx="16" fill="#1d3f94"/>
+   <rect x="34" y="40" width="172" height="190" rx="8" fill="#fffdf6"/>
+   <rect x="214" y="40" width="172" height="190" rx="8" fill="#fffdf6"/>
+   <g stroke="#c9d6f5" stroke-width="2">
+    <line x1="44" y1="80" x2="196" y2="80"/><line x1="44" y1="115" x2="196" y2="115"/><line x1="44" y1="150" x2="196" y2="150"/><line x1="44" y1="185" x2="196" y2="185"/>
+    <line x1="224" y1="80" x2="376" y2="80"/><line x1="224" y1="115" x2="376" y2="115"/><line x1="224" y1="150" x2="376" y2="150"/><line x1="224" y1="185" x2="376" y2="185"/>
+   </g>
+   <g font-family="Baloo 2, sans-serif" font-weight="800" fill="#1b2240">
+    <text x="52" y="74" font-size="28">7 × 8 = 56</text>
+    <text x="52" y="109" font-size="24" fill="#2b59c3">¾ + ¼ = 1</text>
+    <text x="52" y="144" font-size="24">4 572</text>
+    <text x="232" y="74" font-size="26">je suis</text>
+    <text x="232" y="109" font-size="24" fill="#2b59c3">des chevaux</text>
+    <text x="232" y="144" font-size="24">il <tspan fill="#ff6b4a">a</tspan> / <tspan fill="#ff6b4a">à</tspan></text>
+   </g>
+   <g transform="translate(250 196) rotate(-18)">
+    <rect width="150" height="22" rx="4" fill="#ffd23f"/><rect x="128" width="22" height="22" fill="#f7a8b8"/>
+    <polygon points="0,0 -26,11 0,22" fill="#f4d7a1"/><polygon points="-18,7 -26,11 -18,15" fill="#1b2240"/>
+   </g>
+   <g fill="#ffd23f"><path d="M380 14l7 14 15 2-11 10 3 15-14-7-14 7 3-15-11-10 15-2z"/><path d="M22 6l5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1z" transform="scale(.8) translate(2 10)"/></g>
+  </svg>
+ </div>
+</header>
+
+<style>
+main{padding:26px 0 40px}
+.sec h2{font-size:30px;margin:8px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:14px;margin-bottom:26px}
+.mod{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px;text-align:left;display:flex;flex-direction:column;gap:6px;min-height:120px;transition:transform .15s}
+.mod:hover{transform:translateY(-2px);border-color:var(--blue)}
+.mod b{font-family:"Baloo 2",sans-serif;font-size:21px;line-height:1.1}
+.mod span{color:var(--soft);font-size:15px}
+.mod .st{margin-top:auto;font-size:22px;letter-spacing:2px;color:var(--sun)}
+.mod .st i{font-style:normal;color:var(--line)}
+.m-fr .mod:hover{border-color:var(--coral)}
+.note{font-size:14px;color:var(--soft);margin:0}
+</style>
+<main class="wrap" id="app">
+ <section id="home">
+  <div class="sec">
+   <h2>Mathématiques</h2>
+   <div class="grid" id="g-math"></div>
+  </div>
+  <div class="sec m-fr">
+   <h2>Français</h2>
+   <div class="grid" id="g-fr"></div>
+  </div>
+  <p class="note">Activités inspirées des attentes de 4e année en Ontario. Les meilleurs résultats restent sur cet appareil.</p>
+ </section>
+
+<style>
+#quiz{display:none;max-width:720px;margin:0 auto}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.back{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:8px 14px;min-height:44px;font-weight:800}
+.bar{flex:1;height:14px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar div{height:100%;background:var(--sun);width:0;transition:width .3s}
+.cnt{font-weight:800;color:var(--soft)}
+.qcard{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px}
+.qcard h3{font-size:18px;color:var(--soft);font-family:Nunito,sans-serif;font-weight:800;margin-bottom:6px}
+.prompt{font-family:"Baloo 2",sans-serif;font-size:clamp(28px,6vw,40px);font-weight:800;line-height:1.15;margin-bottom:14px}
+.vis{margin:0 0 16px}
+.vis svg{width:100%;max-width:420px;height:auto;display:block}
+.say{background:var(--coral);color:#fff;border-radius:16px;padding:14px 20px;font-weight:800;font-size:19px;min-height:56px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.opt{background:var(--bg);border:3px solid var(--line);border-radius:16px;padding:16px 10px;font-family:"Baloo 2",sans-serif;font-size:clamp(22px,5vw,30px);font-weight:800;min-height:72px}
+.opt:hover:enabled{border-color:var(--blue)}
+.opt.good{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.bad{background:var(--coral);border-color:var(--coral);color:#fff}
+.fb{margin-top:16px;padding:14px 16px;border-radius:14px;font-size:17px;display:none}
+.fb.show{display:block}
+.fb.y{background:color-mix(in srgb,var(--ok) 16%,transparent)}
+.fb.n{background:color-mix(in srgb,var(--coral) 16%,transparent)}
+.next{margin-top:14px;width:100%;background:var(--blue);color:#fff;border-radius:16px;padding:14px;font-weight:800;font-size:20px;min-height:56px;display:none}
+.next.show{display:block}
+</style>
+ <section id="quiz" aria-live="polite">
+  <div class="top">
+   <button class="back" id="quit">← Accueil</button>
+   <div class="bar"><div id="prog"></div></div>
+   <span class="cnt" id="cnt"></span>
+  </div>
+  <div class="qcard">
+   <h3 id="qtitle"></h3>
+   <div class="prompt" id="prompt"></div>
+   <div class="vis" id="vis"></div>
+   <div class="opts" id="opts"></div>
+   <div class="fb" id="fb"></div>
+   <button class="next" id="next">Question suivante →</button>
+  </div>
+ </section>
+
+<style>
+#end{display:none;max-width:560px;margin:0 auto;text-align:center}
+#end .qcard{padding:30px 22px}
+#end h2{font-size:40px}
+.big{font-size:64px;letter-spacing:6px;color:var(--sun);margin:8px 0}
+.big i{font-style:normal;color:var(--line)}
+#end p{font-size:19px;margin:6px 0 18px}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.row button{border-radius:16px;padding:14px 22px;font-weight:800;font-size:19px;min-height:56px}
+#again{background:var(--blue);color:#fff}
+#home2{background:var(--card);border:2px solid var(--line)}
+</style>
+ <section id="end">
+  <div class="qcard">
+   <h2 id="etitle"></h2>
+   <div class="big" id="estars"></div>
+   <p id="escore"></p>
+   <div class="row"><button id="again">Rejouer</button><button id="home2">Choisir une autre activité</button></div>
+  </div>
+ </section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const nf=n=>n.toLocaleString('fr-CA');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function opts(ans,cands,fill){const s=[ans];for(const c of cands)if(s.length<4&&!s.includes(c))s.push(c);let g=0;while(s.length<4&&g++<200){const c=fill();if(!s.includes(c))s.push(c)}return shuf(s)}
+function numOpts(ans,cands){return opts(ans,cands.filter(c=>c>=0),()=>Math.max(0,ans+R(-12,12))).map(String)}
+
+/* ---- données de français ---- */
+const PRON=['je','tu','il / elle','nous','vous','ils / elles'];
+const VERBS={'être':['suis','es','est','sommes','êtes','sont'],'avoir':['ai','as','a','avons','avez','ont'],'aller':['vais','vas','va','allons','allez','vont'],'faire':['fais','fais','fait','faisons','faites','font'],'chanter':['chante','chantes','chante','chantons','chantez','chantent'],'jouer':['joue','joues','joue','jouons','jouez','jouent'],'finir':['finis','finis','finit','finissons','finissez','finissent'],'manger':['mange','manges','mange','mangeons','mangez','mangent']};
+const HOMO=[
+ ['a','à',[['Léa ___ un chat noir.','a'],['Nous allons ___ l\'école.','à'],['Il ___ faim ce matin.','a'],['Je pense ___ toi.','à'],['Mon frère ___ gagné la course.','a'],['Elle joue ___ la balle.','à']],'« a » est le verbe avoir : tu peux le remplacer par « avait ». Sinon, on écrit « à ».'],
+ ['et','est',[['Le ciel ___ bleu.','est'],['Paul ___ Sara jouent dehors.','et'],['Mon chien ___ gentil.','est'],['J\'aime les pommes ___ les poires.','et'],['Il ___ dans le jardin.','est']],'« est » est le verbe être : tu peux le remplacer par « était ». « et » veut dire « et puis ».'],
+ ['son','sont',[['Les enfants ___ contents.','sont'],['Il range ___ sac.','son'],['Ils ___ partis tôt.','sont'],['Elle prend ___ crayon.','son']],'« sont » est le verbe être : tu peux le remplacer par « étaient ». « son » veut dire « le sien ».'],
+ ['on','ont',[['Mes amis ___ un ballon.','ont'],['Ce soir, ___ mange une pizza.','on'],['Les oiseaux ___ chanté.','ont'],['Demain, ___ va au parc.','on']],'« ont » est le verbe avoir : tu peux le remplacer par « avaient ». « on » peut être remplacé par « il ».']
+];
+const PLUR=[['un cheval','des chevaux',['des chevals','des chevauxs','des chevales'],'Les noms en -al font souvent -aux.'],['un jeu','des jeux',['des jeus','des jeuxs','des jeues'],'Les noms en -eu prennent un x.'],['un bateau','des bateaux',['des bateaus','des bateauxs','des batteaux'],'Les noms en -eau prennent un x.'],['un bijou','des bijoux',['des bijous','des bijouxs','des bijoues'],'Bijou fait partie des 7 noms en -ou qui prennent un x.'],['un clou','des clous',['des cloux','des clouxs','des cloues'],'La plupart des noms en -ou prennent un s.'],['un journal','des journaux',['des journals','des journeaux','des journauxs'],'Les noms en -al font souvent -aux.'],['une souris','des souris',['des sourises','des sourix','des sourisses'],'Un nom qui finit déjà par s ne change pas.'],['un nez','des nez',['des nezs','des nezes','des neux'],'Un nom qui finit par z ne change pas.'],['un chapeau','des chapeaux',['des chapeaus','des chapaux','des chapeauxs'],'Les noms en -eau prennent un x.'],['un genou','des genoux',['des genous','des genouxs','des genoues'],'Genou fait partie des 7 noms en -ou qui prennent un x.'],['un travail','des travaux',['des travails','des travailles','des travals'],'Travail devient travaux au pluriel.'],['une fleur','des fleurs',['des fleur','des fleurx','des fleures'],'La plupart des noms prennent un s au pluriel.'],['un gâteau','des gâteaux',['des gâteaus','des gatteaux','des gâteauxs'],'Les noms en -eau prennent un x.']];
+const DICT=[['maison','maisson','mèson','maizon'],['école','écolle','équole','aicole'],['oiseau','oizeau','oisau','oiseo'],['automne','autonne','automme','otomne'],['beaucoup','beaucou','bocoup','beaucoud'],['toujours','toujour','tojours','toujoure'],['papillon','papiyon','papilon','pappillon'],['chocolat','chocola','choccolat','chokolat'],['pantalon','pantalont','pentalon','pantallon'],['hiver','iver','hivert','hivère'],['montagne','montaigne','montanie','montagnne'],['citrouille','sitrouille','citrouie','citrouye'],['neige','nège','neije','naige'],['grand-mère','grand-maire','grand-mer','grant-mère'],['bonhomme','bonome','bonhome','bonnhomme']];
+
+/* ---- générateurs ---- */
+const MODS={
+ mult:{s:'math',n:'Tables de multiplication',d:'De 2 × 1 à 10 × 10',q(){const a=R(2,10),b=R(1,10),p=a*b;return{p:`${a} × ${b} = ?`,o:numOpts(p,[a*(b+1),a*(b-1),(a+1)*b,p+1]),a:String(p),e:`${a} × ${b} = ${p}. C'est ${a} groupes de ${b}.`}}},
+ div:{s:'math',n:'Division',d:'Les divisions liées aux tables',q(){const a=R(2,10),b=R(1,10),p=a*b;return{p:`${p} ÷ ${a} = ?`,o:numOpts(b,[b+1,b-1,a,b+2]),a:String(b),e:`${p} ÷ ${a} = ${b}, parce que ${a} × ${b} = ${p}.`}}},
+ pos:{s:'math',n:'Valeur de position',d:'Les nombres jusqu\'à 10 000',q(){const d=shuf([1,2,3,4,5,6,7,8,9]).slice(0,4),n=+d.join(''),P=['unités de mille','centaines','dizaines','unités'],i=R(0,3);return{p:`Dans ${nf(n)}, quel chiffre est à la position des ${P[i]} ?`,o:shuf(d.map(String)),a:String(d[i]),e:`${nf(n)} = ${d[0]} unités de mille, ${d[1]} centaines, ${d[2]} dizaines et ${d[3]} unités.`}}},
+ arr:{s:'math',n:'Arrondir',d:'À la dizaine ou à la centaine près',q(){const c=Math.random()<.5,u=c?100:10;let n;do{n=R(110,9890)}while(n%u===0||n%u===u/2);const r=Math.round(n/u)*u,lo=Math.floor(n/u)*u,hi=lo+u,other=r===lo?hi:lo;return{p:`Arrondis ${nf(n)} à la ${c?'centaine':'dizaine'} près.`,o:opts(r,[other,r+u,r-u],()=>r+u*R(-3,3)).map(nf),a:nf(r),e:`${nf(n)} est entre ${nf(lo)} et ${nf(hi)}. Il est plus près de ${nf(r)}.`}}},
+ frac:{s:'math',n:'Fractions',d:'Lire une fraction sur un dessin',q(){const d=pick([2,3,4,5,6,8]),n=R(1,d-1);const f=(a,b)=>`${a}/${b}`;return{p:'Quelle fraction de la barre est colorée ?',v:{fr:[n,d]},o:opts(f(n,d),[f(d-n,d),f(n,d+1),f(n+1,d),f(n,d-1)].filter(x=>{const[p,q]=x.split('/').map(Number);return p>0&&p<q}),()=>{const q=R(2,9);return f(R(1,q-1),q)}),a:f(n,d),e:`La barre a ${d} parts égales et ${n} ${n>1?'sont colorées':'est colorée'} : c'est ${n}/${d}.`}}},
+ calc:{s:'math',n:'Addition et soustraction',d:'Avec des nombres à 3 chiffres',q(){let a=R(120,899),b=R(105,a>500?a-10:899);const add=Math.random()<.5||b>=a;const r=add?a+b:a-b;return{p:`${nf(a)} ${add?'+':'−'} ${nf(b)} = ?`,o:opts(r,[r+10,r-10,r+100,r-1],()=>r+R(-20,20)).map(nf),a:nf(r),e:`${nf(a)} ${add?'+':'−'} ${nf(b)} = ${nf(r)}. Pense à ${add?'la retenue':'l\'emprunt'} quand une colonne dépasse.`}}},
+ conj:{s:'fr',n:'Conjugaison au présent',d:'Être, avoir, aller, faire et plus',q(){const v=pick(Object.keys(VERBS)),F=VERBS[v],i=R(0,5),ans=F[i];let pr=PRON[i];if(i===0&&/^[aeiouéê]/.test(ans))pr="j'";return{p:`${v} → ${pr}${pr.endsWith("'")?'':' '}___`,o:opts(ans,shuf([...new Set(F)]),()=>pick(F)),a:ans,e:`Au présent : ${PRON.map((p,k)=>(k===0&&/^[aeiouéê]/.test(F[0])?"j'":p+' ')+F[k]).join(', ')}.`}}},
+ homo:{s:'fr',n:'Homophones',d:'a / à, et / est, son / sont, on / ont',q(){const[x,y,L,rule]=pick(HOMO),[t,ans]=pick(L);const start=t.startsWith('___');const cap=w=>start?w[0].toUpperCase()+w.slice(1):w;return{p:t,html:1,o:shuf([cap(x),cap(y)]),a:cap(ans),e:rule}}},
+ plur:{s:'fr',n:'Le pluriel des noms',d:'-s, -x, -aux et les exceptions',q(){const[s,p,w,e]=pick(PLUR);return{p:`${s} → des ___`,o:shuf([p,...w]),a:p,e:e}}},
+ dict:{s:'fr',n:'Dictée de mots',d:'Écoute le mot et choisis la bonne orthographe',q(){const W=pick(DICT);return{p:'Écoute le mot, puis choisis la bonne orthographe.',v:{say:W[0]},o:shuf(W),a:W[0],e:`On écrit « ${W[0]} ».`}}}
+};
+const canSpeak='speechSynthesis' in window;
+if(!canSpeak)delete MODS.dict;
+
+/* ---- état ---- */
+let best={};try{best=JSON.parse(localStorage.getItem('atelier4e.best')||'{}')}catch(e){}
+function saveBest(){try{localStorage.setItem('atelier4e.best',JSON.stringify(best))}catch(e){}}
+const stars=s=>s>=9?3:s>=7?2:s>=5?1:0;
+const starHTML=k=>'★'.repeat(k)+'<i>'+'★'.repeat(3-k)+'</i>';
+let S={view:'home',mod:null,qs:[],i:0,score:0,done:false,picked:null};
+
+function homeView(){
+ for(const g of['math','fr'])$('g-'+g).innerHTML=Object.entries(MODS).filter(([,m])=>m.s===g).map(([k,m])=>`<button class="mod" data-m="${k}"><b>${m.n}</b><span>${m.d}</span><div class="st" aria-label="${stars(best[k]||0)} étoiles sur 3">${starHTML(stars(best[k]||0))}</div></button>`).join('');
+}
+function show(v){for(const id of['home','quiz','end'])$(id).style.display=id===v?'block':'none';S.view=v;v==='home'?scrollTo(0,0):$('app').scrollIntoView()}
+function start(k){const m=MODS[k];const qs=[];let g=0;while(qs.length<10&&g++<100){const q=m.q();if(!qs.some(x=>x.p===q.p&&x.a===q.a))qs.push(q)}S={view:'quiz',mod:k,qs,i:0,score:0,done:false,picked:null};render()}
+function fracSVG(n,d){const w=400/d;let s='';for(let i=0;i<d;i++)s+=`<rect x="${10+i*w}" y="10" width="${w}" height="70" fill="${i<n?'#ff6b4a':'none'}" stroke="currentColor" stroke-width="3"/>`;return`<svg viewBox="0 0 420 90" role="img" aria-label="Barre partagée en ${d} parts">${s}</svg>`}
+function speak(w){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='fr-CA';u.rate=.8;const vs=speechSynthesis.getVoices().filter(v=>v.lang.startsWith('fr'));if(vs.length)u.voice=vs.find(v=>v.lang==='fr-CA')||vs[0];speechSynthesis.speak(u)}catch(e){}}
+function render(){
+ if(S.view==='home'){homeView();show('home');return}
+ if(S.view==='end'){endView();return}
+ show('quiz');const m=MODS[S.mod],q=S.qs[S.i];
+ $('qtitle').textContent=m.n;$('cnt').textContent=`${S.i+1} / ${S.qs.length}`;$('prog').style.width=(S.i/S.qs.length*100)+'%';
+ if(q.html)$('prompt').innerHTML=esc(q.p).replace('___','<u>&nbsp;___&nbsp;</u>');else $('prompt').textContent=q.p;
+ $('vis').innerHTML=q.v?.fr?fracSVG(...q.v.fr):q.v?.say?'<button class="say" id="say">Écouter le mot</button>':'';
+ if(q.v?.say)$('say').onclick=()=>speak(q.v.say);
+ $('opts').innerHTML=q.o.map(o=>`<button class="opt">${esc(o)}</button>`).join('');
+ const fb=$('fb');fb.className='fb';fb.textContent='';$('next').className='next';
+ if(S.done)mark(S.picked,false);
+}
+function mark(val,count){
+ const q=S.qs[S.i],ok=val===q.a;S.done=true;S.picked=val;if(count&&ok)S.score++;
+ for(const b of $('opts').children){b.disabled=true;if(b.textContent===q.a)b.classList.add('good');else if(b.textContent===val)b.classList.add('bad')}
+ const fb=$('fb');fb.className='fb show '+(ok?'y':'n');fb.textContent=(ok?'Bravo ! ':`Presque ! La bonne réponse est « ${q.a} ». `)+q.e;
+ const n=$('next');n.className='next show';n.textContent=S.i<S.qs.length-1?'Question suivante →':'Voir mon résultat →';n.focus();
+}
+function endView(){
+ show('end');const k=stars(S.score);if(S.score>(best[S.mod]||0)){best[S.mod]=S.score;saveBest()}
+ $('etitle').textContent=k===3?'Excellent !':k===2?'Très bien !':k===1?'Bon travail !':'Continue, tu progresses !';
+ $('estars').innerHTML=starHTML(k);$('escore').textContent=`${MODS[S.mod].n} : ${S.score} ${S.score>1?'bonnes réponses':'bonne réponse'} sur ${S.qs.length}.`;
+}
+document.addEventListener('click',e=>{
+ const m=e.target.closest('.mod');if(m){start(m.dataset.m);return}
+ const o=e.target.closest('.opt');if(o&&!S.done){mark(o.textContent,true);if(MODS[S.mod].s==='fr'&&S.mod==='dict')speak(S.qs[S.i].a)}
+});
+$('next').onclick=()=>{if(S.i<S.qs.length-1){S.i++;S.done=false;S.picked=null;render()}else{S.view='end';render()}};
+$('quit').onclick=()=>{S.view='home';render()};
+$('home2').onclick=()=>{S.view='home';render()};
+$('again').onclick=()=>start(S.mod);
+document.addEventListener('keydown',e=>{if(S.view!=='quiz')return;if(!S.done&&/^[1-4]$/.test(e.key)){const b=$('opts').children[+e.key-1];if(b)b.click()}});
+
+const boot=d=>{if(d&&d.view&&(d.view==='home'||MODS[d.mod]))S=d;render()};
+window.claude?.hot?.snapshot(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
